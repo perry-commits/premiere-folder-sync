@@ -1,0 +1,11 @@
+{
+  "name": "premiere-folder-sync",
+  "version": "1.0.0",
+  "description": "Premiere Pro CEP panel that watches a Finder folder and auto-imports new assets into the matching project bin.",
+  "private": true,
+  "scripts": {
+    "install-extension": "bash scripts/install-mac.sh",
+    "uninstall-extension": "bash scripts/uninstall-mac.sh"
+  },
+  "license": "UNLICENSED"
+}

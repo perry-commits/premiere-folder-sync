@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>Folder Sync</title>
+    <link rel="stylesheet" href="./css/style.css" />
+</head>
+<body>
+    <div class="panel">
+        <h1>Premiere Folder Sync</h1>
+
+        <div class="row">
+            <button id="choose-folder">Choose Folder…</button>
+            <div id="folder-path" class="folder-path">No folder selected</div>
+        </div>
+
+        <div class="row">
+            <button id="toggle-watch">Start Watching</button>
+            <span id="status" class="status off">Stopped</span>
+        </div>
+
+        <div class="log-wrap">
+            <div class="log-title">Activity</div>
+            <div id="log" class="log"></div>
+        </div>
+
+        <input type="file" id="folder-input" webkitdirectory directory multiple style="display:none" />
+    </div>
+
+    <script src="./js/CSInterface.js"></script>
+    <script src="./js/main.js"></script>
+</body>
+</html>
